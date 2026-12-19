@@ -1,0 +1,10 @@
+/*.console
+/delivery/
+/evidence/
+/results/*
+!/results/waves/
+/results/waves/*
+!/results/waves/*.wcfg
+/report-source/
+/lab4.pdf
+__pycache__/
